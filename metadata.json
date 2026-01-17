@@ -1,0 +1,8 @@
+{
+  "name": "AgroLorentes",
+  "description": "Sistema de gestión integral para explotaciones agrícolas de Luis Lorente: control de parcelas, tratamientos, riego y cosecha.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
