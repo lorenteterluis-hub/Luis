@@ -1,12 +1,12 @@
 
 import React, { useState, useEffect } from 'react';
 import { AppView, Parcela, Tratamiento, Riego, Cosecha, CampanaFinalizada } from './types';
-import Dashboard from './components/Dashboard';
-import ParcelaManager from './components/ParcelaManager';
-import TratamientoLog from './components/TratamientoLog';
-import RiegoLog from './components/RiegoLog';
-import CosechaLog from './components/CosechaLog';
-import HistoryView from './components/HistoryView';
+import Dashboard from './Dashboard';
+import ParcelaManager from './ParcelaManager';
+import TratamientoLog from './TratamientoLog';
+import RiegoLog from './RiegoLog';
+import CosechaLog from './CosechaLog';
+import HistoryView from './HistoryView';
 
 const DEFAULT_PARCELAS: Parcela[] = [
   { id: 'p1', nombre: 'La Solana', cultivo: 'Olivar', superficie: 5.2 },
